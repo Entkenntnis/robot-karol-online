@@ -2,7 +2,7 @@
 
 Notizen und Inspirationssammlung
 
-Theoretische Grundlagen sind im Forschungsbeitrag skizziert:
+Begründung der Notwendigkeit sind im Forschungsbeitrag skizziert:
 
 > Ein menschenzentrierter Ansatz zur Gestaltung einer resilienten Lernumgebung für den Programmiereinstieg skizziert
 
